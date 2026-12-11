@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postador de Vídeos</title>
+<meta name="description" content="Programa de computador que envia os vídeos da sua pasta para a sua conta do TikTok, pela API oficial da plataforma.">
+<link rel="icon" href="icone.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="heroi">
+  <div class="topo">
+    <a class="marca" href="index.html">Postador de Vídeos</a>
+  </div>
+  <div class="heroi__grade">
+    <div>
+      <h1>Seus vídeos vão para o TikTok no horário que você marcar.</h1>
+      <p class="heroi__texto">O Postador de Vídeos é um programa de computador que envia os vídeos da sua pasta para a sua conta do TikTok, pela API oficial da plataforma. Ele roda no seu próprio computador e não pede a sua senha.</p>
+    </div>
+    <figure class="folha" aria-label="Exemplo da fila de um dia: três vídeos, o primeiro já publicado.">
+      <p class="folha__titulo">Fila de hoje</p>
+      <ul class="fila" aria-hidden="true">
+        <li class="fila__linha fila__linha--ativa">
+          <span class="fila__hora">09:00</span>
+          <span class="fila__arquivo">abertura.mp4</span>
+          <span class="fila__estado"><span class="na-fila"><i class="marcador"></i>na fila</span><span class="publicado"><i class="marcador"></i>publicado</span></span>
+        </li>
+        <li class="fila__linha">
+          <span class="fila__hora">12:30</span>
+          <span class="fila__arquivo">bastidores.mp4</span>
+          <span class="fila__estado"><span><i class="marcador"></i>na fila</span></span>
+        </li>
+        <li class="fila__linha">
+          <span class="fila__hora">18:00</span>
+          <span class="fila__arquivo">resumo.mp4</span>
+          <span class="fila__estado"><span><i class="marcador"></i>na fila</span></span>
+        </li>
+      </ul>
+    </figure>
+  </div>
+</header>
+
+<main>
+  <section class="secao">
+    <h2>Como funciona</h2>
+    <ol class="passos">
+      <li class="passo">
+        <span class="passo__num">1</span>
+        <h3>Autorize sua conta</h3>
+        <p>Você entra no TikTok pelo navegador e autoriza o programa. O acesso fica guardado no seu computador e pode ser revogado quando quiser.</p>
+      </li>
+      <li class="passo">
+        <span class="passo__num">2</span>
+        <h3>Monte a fila</h3>
+        <p>Aponte a pasta dos vídeos, escreva as legendas e marque o horário de cada um.</p>
+      </li>
+      <li class="passo">
+        <span class="passo__num">3</span>
+        <h3>Deixe o programa aberto</h3>
+        <p>Na hora marcada, ele envia o vídeo e mostra se o TikTok publicou.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="limites">
+    <div class="secao">
+      <h2>O que esperar</h2>
+      <ul class="lista-limites">
+        <li>
+          <strong>O horário é do programa, não do TikTok.</strong>
+          <span>A API do TikTok não agenda publicações. Quem espera o horário é o programa, com o computador ligado.</span>
+        </li>
+        <li>
+          <strong>Posts privados até a auditoria.</strong>
+          <span>Enquanto o TikTok não aprovar o aplicativo, os vídeos só podem ser publicados como privados.</span>
+        </li>
+        <li>
+          <strong>O TikTok limita os envios.</strong>
+          <span>Cada conta tem um limite por minuto e por dia. Quando ele é atingido, o programa para e avisa.</span>
+        </li>
+        <li>
+          <strong>Ele não edita nem revisa o vídeo.</strong>
+          <span>O conteúdo e as legendas são responsabilidade de quem envia.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape__grade">
+    <span class="rodape__marca">Postador de Vídeos</span>
+    <nav aria-label="Documentos">
+      <a href="termos.html">Termos de Uso</a>
+      <a href="privacidade.html">Política de Privacidade</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
